@@ -15,3 +15,5 @@ Welcome to the YCP_EVOS wiki!
 ## (NEEDED TO BUILD PROJECT)
  * [SdFat](http://platformio.org/lib/show/322/SdFat?utm_source=platformio&utm_medium=piohome)
  * [cppQueue](http://platformio.org/lib/show/1566/Queue?utm_source=platformio&utm_medium=piohome)
+
+# [PlatformIO Quickstart page](http://docs.platformio.org/en/latest/quickstart.html)
