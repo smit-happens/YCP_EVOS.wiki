@@ -6,4 +6,7 @@
 6. In the terminal tab that appears, if you have a Teensy 3.6 type in: "platformio init --board teensy36" or if you have a Teensy 3.5 type in: "platformio init --board teensy35"
 7. After it initializes the directory, make a new file under the "src" folder and call it "main.cpp"
 8. To commit your changes, click the "Y" looking icon to get to the GitHub tab of VSCode to type your commit message at the top of the sidebar
-9. In order to use the PlatformIO keyboard shortcuts, close and reopen VSCode to the project you
+
+## VSCode IntelliSense
+ - Close and reopen VSCode for project you just created
+ - This also enables PlatformIO keyboard shortcuts
