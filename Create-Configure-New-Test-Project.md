@@ -9,4 +9,4 @@
 
 ## VSCode IntelliSense
  - Close and reopen VSCode for project you just created
- - This also enables PlatformIO keyboard shortcuts
+ - This solves the "include path" issue and also enables PlatformIO keyboard shortcuts
