@@ -16,7 +16,7 @@ Welcome to the YCP_EVOS wiki!
 # PlatformIO Libraries
 ## NEEDED TO BUILD PROJECT
  * [SdFat](http://platformio.org/lib/show/322/SdFat?utm_source=platformio&utm_medium=piohome)
- * [cppQueue](http://platformio.org/lib/show/1566/Queue?utm_source=platformio&utm_medium=piohome)
+ * TODO: find Queue library compatible with Arduino
 ## Included in PlatformIO
  * [FlexCAN](https://github.com/collin80/FlexCAN_Library)
  * [ST7565 (our display)](https://github.com/adafruit/ST7565-LCD)
