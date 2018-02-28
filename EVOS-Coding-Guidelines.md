@@ -2,7 +2,7 @@
 ## Variable Names
  - Use camelCase
  - If your variable is multiple words long, go from: general ▶️ specific
-   - Dont't | Do
+   - Don't | Do
      ------ | ---
      `valueMotorTemperuature` | `temperatureMotorValue`
 
