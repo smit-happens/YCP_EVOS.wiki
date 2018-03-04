@@ -4,3 +4,4 @@
  - [`sed` Download link](https://sourceforge.net/projects/gnuwin32/files/sed/4.2.1/sed-4.2.1-setup.exe/download)
  - [PlatformIO J-Link as Debugger and Uploader](http://docs.platformio.org/en/latest/plus/debugging.html#j-link-as-debugger-and-uploader)
  - [Modifying Path Variable for `sed`](https://helpdeskgeek.com/how-to/fix-not-recognized-as-an-internal-or-external-command/)
+ - [J-Link setup software links (In google drive)](https://drive.google.com/drive/folders/1udIuy-UlTuIwv1xJEQyc4b32npekbelK?usp=sharing)
