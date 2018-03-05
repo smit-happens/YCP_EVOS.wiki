@@ -1,5 +1,6 @@
 # Configuring J-Link (Windows)
  - [J-Link Software Page](https://www.segger.com/downloads/jlink/)
+ - [J-Link EDU mini pinout](https://www.segger.com/products/debug-probes/j-link/models/j-link-edu-mini/)
  - [Guide for Teensy 3.6 Hardware Modification](https://mcuoneclipse.com/2017/04/29/modifying-the-teensy-3-5-and-3-6-for-arm-swd-debugging/)
  - [`sed` Download link](https://sourceforge.net/projects/gnuwin32/files/sed/4.2.1/sed-4.2.1-setup.exe/download)
  - [PlatformIO J-Link as Debugger and Uploader](http://docs.platformio.org/en/latest/plus/debugging.html#j-link-as-debugger-and-uploader)
